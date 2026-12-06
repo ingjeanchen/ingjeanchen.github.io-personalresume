@@ -1,0 +1,205 @@
+:root {
+  --sky-top: #dcecfb;
+  --sky-bottom: #fdf8ee;
+  --cream: #fffdf7;
+  --blue: #7fb2e5;
+  --blue-deep: #4f7fb3;
+  --text: #3f4a5a;
+  --muted: #7b8796;
+  --star: #f9dd8c;
+  --line: #e3ecf6;
+}
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; }
+
+body {
+  min-height: 100vh;
+  font-family: 'Quicksand', 'Noto Sans TC', sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+  background: var(--sky-bottom);
+  padding: 4rem 1.25rem;
+}
+
+/* ---------- 背景雲朵與星星 ---------- */
+.sky {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--sky-top) 0%, #eaf3fc 45%, var(--sky-bottom) 100%);
+}
+
+.cloud {
+  position: absolute;
+  fill: #ffffff;
+  opacity: 0.9;
+  filter: drop-shadow(0 4px 8px rgba(127, 178, 229, 0.18));
+  animation: drift 14s ease-in-out infinite alternate;
+}
+.c1 { width: 140px; top: 7%;  left: 6%; }
+.c2 { width: 100px; top: 24%; right: 8%; animation-duration: 18s; }
+.c3 { width: 120px; bottom: 12%; left: 10%; animation-duration: 16s; opacity: 0.75; }
+
+.star {
+  position: absolute;
+  fill: var(--star);
+  animation: twinkle 3.5s ease-in-out infinite;
+}
+.s1 { width: 22px; top: 12%; right: 22%; }
+.s2 { width: 16px; top: 42%; left: 4%;  animation-delay: 1s; }
+.s3 { width: 18px; bottom: 22%; right: 6%; animation-delay: 2s; }
+.s4 { width: 14px; top: 4%; left: 38%; animation-delay: 0.5s; }
+
+.twinkle {
+  position: absolute;
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--star);
+  animation: twinkle 2.8s ease-in-out infinite;
+}
+.t1 { top: 18%; left: 24%; }
+.t2 { top: 60%; right: 14%; animation-delay: 0.8s; }
+.t3 { bottom: 8%; right: 34%; animation-delay: 1.6s; }
+.t4 { top: 34%; right: 30%; animation-delay: 2.2s; }
+
+@keyframes drift {
+  from { transform: translateX(0); }
+  to   { transform: translateX(24px); }
+}
+@keyframes twinkle {
+  0%, 100% { opacity: 0.35; transform: scale(0.85); }
+  50%      { opacity: 1;    transform: scale(1.1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cloud, .star, .twinkle { animation: none; }
+}
+
+/* ---------- 主卡片 ---------- */
+.card {
+  position: relative;
+  z-index: 1;
+  max-width: 640px;
+  margin: 0 auto;
+  background: var(--cream);
+  border-radius: 28px;
+  padding: 3rem 2.5rem 2rem;
+  box-shadow: 0 10px 40px rgba(79, 127, 179, 0.12);
+}
+
+.profile { text-align: center; }
+
+.avatar {
+  width: 128px;
+  height: 128px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #fff;
+  box-shadow: 0 0 0 3px var(--sky-top);
+}
+
+h1 {
+  margin: 1rem 0 0.2rem;
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+h1 .en {
+  display: block;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.tagline {
+  margin: 0.4rem 0 1.2rem;
+  color: var(--blue-deep);
+  font-size: 0.95rem;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+}
+.links a {
+  text-decoration: none;
+  color: var(--blue-deep);
+  background: #eef5fd;
+  padding: 0.35rem 1rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s;
+}
+.links a:hover,
+.links a:focus-visible {
+  background: var(--blue);
+  color: #fff;
+}
+
+section { margin-top: 2.4rem; }
+
+h2 {
+  font-size: 1.1rem;
+  margin: 0 0 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px dashed var(--line);
+}
+h2 .dot { color: var(--blue); margin-right: 0.25rem; }
+
+/* ---------- 時間軸 ---------- */
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.timeline li {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  gap: 1rem;
+  padding: 0.6rem 0;
+}
+.timeline .when {
+  color: var(--blue-deep);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+.timeline strong { font-weight: 700; }
+.timeline p { margin: 0; color: var(--muted); font-size: 0.93rem; }
+.timeline .note::before { content: "✦ "; color: var(--star); }
+
+/* ---------- 技能小標籤 ---------- */
+.chips {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.chips li {
+  background: #fff7e3;
+  border: 1px solid #f6e6bd;
+  border-radius: 999px;
+  padding: 0.25rem 0.85rem;
+  font-size: 0.88rem;
+}
+
+footer {
+  margin-top: 2.8rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+@media (max-width: 520px) {
+  body { padding: 2rem 0.9rem; }
+  .card { padding: 2.2rem 1.4rem 1.6rem; border-radius: 22px; }
+  .timeline li { grid-template-columns: 4.2rem 1fr; gap: 0.7rem; }
+}
