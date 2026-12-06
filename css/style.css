@@ -93,7 +93,7 @@ h1 span { display: block; margin-top: .12em; font-size: .42em; line-height: 1.2;
 .stage { position: relative; width: min(850px, 100%); height: 520px; margin: 64px auto 0; }
 .halo { position: absolute; left: 50%; top: 40px; width: 90%; height: 420px; transform: translateX(-50%);
   background: radial-gradient(closest-side, rgba(163,198,230,.38), transparent); filter: blur(48px); }
-.panel { position: absolute; background: #fff; border: 1px solid var(--edge); border-radius: 14px;
+.panel { position: absolute; z-index: 2; background: #fff; border: 1px solid var(--edge); border-radius: 14px;
   box-shadow: 0 30px 50px -28px rgba(15,30,60,.28), 0 0 0 4px rgba(255,255,255,.6); }
 .panel-photo { left: 14%; top: 20px; width: 300px; padding: 28px 26px; text-align: left; transform: rotate(-4deg);
   display: flex; flex-direction: column; gap: 4px; }
@@ -112,9 +112,9 @@ h1 span { display: block; margin-top: .12em; font-size: .42em; line-height: 1.2;
 .stage .f2 { right: -60px; bottom: 20px; width: 320px; animation-duration: 19s; }
 
 /* ---------- 章節 ---------- */
-.chapter { max-width: 672px; margin: 0 auto; padding: 128px 24px 0; text-align: center; }
-h2 { font-size: clamp(2.5rem, 4.4vw, 4rem); line-height: 1; }
-.lead { margin: 16px 0 56px; color: var(--soft); font-size: 20px; }
+.chapter { max-width: 840px; margin: 0 auto; padding: 128px 24px 0; text-align: center; }
+h2 { font-size: clamp(2.5rem, 4.4vw, 4rem); line-height: 1; margin-bottom: 56px; }
+
 .rows { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; text-align: left; }
 .rows li { display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: start;
   background: #fff; border-radius: 14px; padding: 22px 26px; }
@@ -145,7 +145,7 @@ h2 { font-size: clamp(2.5rem, 4.4vw, 4rem); line-height: 1; }
 .footer h4 { margin: 0 0 12px; font-weight: 600; font-size: 18px; color: #fff; }
 .footer a { display: block; padding: 4px 0; color: rgba(255,255,255,.55); text-decoration: none; font-size: 18px; transition: color .15s; }
 .footer a:hover { color: #fff; }
-.word { margin-top: 48px; font: 600 44cqw/.8 var(--sans); letter-spacing: -.052em; color: #fff; white-space: nowrap; transform: translateY(14%); text-align: center; height: 33cqw; }
+.word { margin-top: 48px; font: 600 19cqw/.8 var(--sans); letter-spacing: -.052em; color: #fff; white-space: nowrap; transform: translateY(14%); text-align: center; height: 15cqw; }
 
 @media (max-width: 860px) {
   .nav nav { display: none; }
@@ -159,12 +159,24 @@ h2 { font-size: clamp(2.5rem, 4.4vw, 4rem); line-height: 1; }
 @media (max-width: 520px) {
   .support { font-size: 18px; }
   .rows li { grid-template-columns: 1fr; gap: 4px; padding: 18px 20px; }
-  .stage { height: 420px; }
-  .panel-photo { width: 190px; left: 4%; }
-  .panel-info { width: 190px; right: 2%; top: 170px; }
+  .stage { height: 540px; }
+  .panel-photo { width: 220px; left: 4%; top: 0; padding: 22px 20px; }
+  .panel-info { width: 220px; right: 4%; top: 220px; padding: 22px 20px; }
   .panel-info strong { font-size: 18px; }
   .close { height: 520px; padding-top: 120px; }
   .sheet { border-radius: 0 0 32px 32px; }
   .footer { margin-top: -32px; }
 }
 @media (prefers-reduced-motion: reduce) { .cloud, .star { animation: none; } html { scroll-behavior: auto; } }
+
+/* ---------- CV blocks ---------- */
+.jobs { display: grid; gap: 12px; text-align: left; }
+.job { background: #fff; border-radius: 14px; padding: 28px 32px; }
+.job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px 16px; flex-wrap: wrap; }
+.job h3 { font-size: 26px; line-height: 1.3; }
+.job .date { color: #7aa0c8; font-weight: 600; font-size: 15px; white-space: nowrap; }
+.job .role { margin: 4px 0 0; color: var(--muted); font-size: 16px; }
+.job ul { margin: 16px 0 0; padding-left: 20px; font-size: 16px; line-height: 1.6; }
+.job li { margin: 10px 0; padding-left: 4px; }
+.job li::marker { color: #7aa0c8; }
+@media (max-width: 520px) { .job { padding: 22px 20px; } .job h3 { font-size: 22px; } }
