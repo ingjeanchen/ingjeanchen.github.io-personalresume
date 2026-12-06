@@ -4,94 +4,155 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>陳盈均 Ing-Jyun (Jean) Chen</title>
-  <meta name="description" content="陳盈均 Ing-Jyun (Jean) Chen 的個人簡歷">
+  <meta name="description" content="陳盈均 Ing-Jyun (Jean) Chen 的個人簡歷：學歷、經歷與聯絡連結。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&family=Libre+Caslon+Text&family=Noto+Serif+TC:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <!-- 背景裝飾：小雲朵與小星星 -->
-  <div class="sky" aria-hidden="true">
-    <svg class="cloud c1" viewBox="0 0 120 60"><path d="M30 50a20 20 0 0 1 0-40 26 26 0 0 1 48-4 18 18 0 0 1 24 18 14 14 0 0 1-4 26z"/></svg>
-    <svg class="cloud c2" viewBox="0 0 120 60"><path d="M30 50a20 20 0 0 1 0-40 26 26 0 0 1 48-4 18 18 0 0 1 24 18 14 14 0 0 1-4 26z"/></svg>
-    <svg class="cloud c3" viewBox="0 0 120 60"><path d="M30 50a20 20 0 0 1 0-40 26 26 0 0 1 48-4 18 18 0 0 1 24 18 14 14 0 0 1-4 26z"/></svg>
-    <svg class="star s1" viewBox="0 0 24 24"><path d="M12 2l2.6 6.9L22 9.3l-5.8 4.6 2 7.1L12 17l-6.2 4 2-7.1L2 9.3l7.4-.4z"/></svg>
-    <svg class="star s2" viewBox="0 0 24 24"><path d="M12 2l2.6 6.9L22 9.3l-5.8 4.6 2 7.1L12 17l-6.2 4 2-7.1L2 9.3l7.4-.4z"/></svg>
-    <svg class="star s3" viewBox="0 0 24 24"><path d="M12 2l2.6 6.9L22 9.3l-5.8 4.6 2 7.1L12 17l-6.2 4 2-7.1L2 9.3l7.4-.4z"/></svg>
-    <svg class="star s4" viewBox="0 0 24 24"><path d="M12 2l2.6 6.9L22 9.3l-5.8 4.6 2 7.1L12 17l-6.2 4 2-7.1L2 9.3l7.4-.4z"/></svg>
-    <span class="twinkle t1"></span>
-    <span class="twinkle t2"></span>
-    <span class="twinkle t3"></span>
-    <span class="twinkle t4"></span>
-  </div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <filter id="soft" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="2"/></filter>
+      <filter id="haze" x="-30%" y="-40%" width="160%" height="180%"><feGaussianBlur stdDeviation="12"/></filter>
+      <symbol id="cloud" viewBox="0 0 400 160">
+        <g filter="url(#haze)" fill="rgba(163,198,230,.32)" transform="translate(0 10)">
+          <ellipse cx="90" cy="110" rx="80" ry="40"/><ellipse cx="190" cy="90" rx="100" ry="55"/>
+          <ellipse cx="300" cy="110" rx="90" ry="42"/><ellipse cx="240" cy="120" rx="130" ry="34"/>
+        </g>
+        <g filter="url(#soft)" fill="#fff">
+          <ellipse cx="85" cy="100" rx="70" ry="34"/><ellipse cx="150" cy="78" rx="62" ry="44"/>
+          <ellipse cx="225" cy="62" rx="74" ry="50"/><ellipse cx="300" cy="94" rx="76" ry="38"/>
+          <ellipse cx="200" cy="108" rx="130" ry="32"/>
+        </g>
+      </symbol>
+      <symbol id="star" viewBox="0 0 24 24"><path d="M12 1.5l2.8 7.2 7.7.5-6 4.8 2 7.5L12 17.4 5.5 21.5l2-7.5-6-4.8 7.7-.5z"/></symbol>
+    </defs>
+  </svg>
 
-  <main class="card">
-    <header class="profile">
-      <img class="avatar" src="profile_pic-1.jpg" alt="陳盈均的照片">
-      <h1>陳盈均 <span class="en">Ing-Jyun (Jean) Chen</span></h1>
-      <p class="tagline">資訊管理與財務金融 ✦ 金融科技</p>
-      <nav class="links" aria-label="聯絡方式">
-        <a href="mailto:jeanchen404@gmail.com">Email</a>
-        <a href="https://github.com/ingjeanchen" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.facebook.com/jeanc1013/" target="_blank" rel="noopener">Facebook</a>
-        <a href="https://www.instagram.com/ing_jean_chen/" target="_blank" rel="noopener">Instagram</a>
+  <div class="sheet">
+    <div class="sky" aria-hidden="true">
+      <svg class="cloud c1"><use href="#cloud"/></svg>
+      <svg class="cloud c2"><use href="#cloud"/></svg>
+      <svg class="cloud c3"><use href="#cloud"/></svg>
+      <svg class="star s1"><use href="#star"/></svg>
+      <svg class="star s2"><use href="#star"/></svg>
+      <svg class="star s3"><use href="#star"/></svg>
+      <svg class="star s4"><use href="#star"/></svg>
+      <svg class="star s5"><use href="#star"/></svg>
+    </div>
+
+    <header class="nav">
+      <a class="brand" href="#top">Jean Chen</a>
+      <nav>
+        <a href="#education">學歷</a>
+        <a href="#experience">經歷</a>
+        <a href="#skills">技能</a>
       </nav>
+      <a class="btn btn-dark" href="mailto:jeanchen404@gmail.com">Email</a>
     </header>
 
-    <section>
-      <h2><span class="dot">☁</span> 學歷 Education</h2>
-      <ul class="timeline">
-        <li>
-          <span class="when">Current</span>
-          <div>
-            <strong>國立陽明交通大學</strong>
-            <p>資訊管理與財務金融學系</p>
-            <p class="note">修習金融科技跨域學程</p>
-          </div>
-        </li>
-        <li>
-          <span class="when">2020</span>
-          <div>
-            <strong>臺北市立中山女子高級中學</strong>
-          </div>
-        </li>
-      </ul>
-    </section>
+    <main id="top">
+      <section class="hero">
+        <p class="tag">陽明交通大學 · 資訊管理與財務金融</p>
+        <h1>陳盈均<br><span>Ing-Jyun (Jean) Chen</span></h1>
+        <p class="support">金融科技跨域學程進行中。<br>下面是我的經歷與連結。</p>
+        <div class="actions">
+          <a class="btn btn-dark" href="mailto:jeanchen404@gmail.com">寄信給我</a>
+          <a class="btn btn-line" href="https://github.com/ingjeanchen" target="_blank" rel="noopener">GitHub</a>
+        </div>
 
-    <section>
-      <h2><span class="dot">☁</span> 經歷 Experience</h2>
-      <ul class="timeline">
-        <li>
-          <span class="when">2021</span>
-          <div>
-            <strong>Hult Prize</strong>
-            <p>參賽者</p>
-          </div>
-        </li>
-        <li>
-          <span class="when">Now</span>
-          <div>
+        <div class="stage" aria-hidden="false">
+          <div class="halo"></div>
+          <div class="panel panel-photo">
+            <small>EXPERIENCE</small>
             <strong>Cake Club</strong>
-            <p>社員</p>
+            <span>社員 · Now</span>
+            <strong class="second">Hult Prize</strong>
+            <span>參賽者 · 2021</span>
           </div>
-        </li>
-      </ul>
-    </section>
+          <div class="panel panel-info">
+            <small>NOW</small>
+            <strong>國立陽明交通大學</strong>
+            <span>資訊管理與財務金融學系</span>
+            <span class="star-line">✦ 金融科技跨域學程</span>
+          </div>
+          <svg class="cloud front f1"><use href="#cloud"/></svg>
+          <svg class="cloud front f2"><use href="#cloud"/></svg>
+        </div>
+      </section>
 
-    <section>
-      <h2><span class="dot">☁</span> 技能 Skills</h2>
-      <ul class="chips">
-        <li>Python</li>
-        <li>C++</li>
-        <li>中文（母語）</li>
-        <li>English：TOEIC 960</li>
-        <li>全民英檢中高級</li>
-        <li>Français：學習中</li>
-      </ul>
-    </section>
+      <section class="chapter" id="education">
+        <h2>學歷</h2>
+        <p class="lead">Education</p>
+        <ul class="rows">
+          <li><span class="when">Current</span><div><strong>國立陽明交通大學</strong><span>資訊管理與財務金融學系</span><em>✦ 修習金融科技跨域學程</em></div></li>
+          <li><span class="when">2020</span><div><strong>臺北市立中山女子高級中學</strong></div></li>
+        </ul>
+      </section>
 
-    <footer>© 2026 Ing-Jyun Chen ✦</footer>
-  </main>
+      <section class="chapter" id="experience">
+        <h2>經歷</h2>
+        <p class="lead">Experience</p>
+        <ul class="rows">
+          <li><span class="when">Now</span><div><strong>Cake Club</strong><span>社員</span></div></li>
+          <li><span class="when">2021</span><div><strong>Hult Prize</strong><span>參賽者</span></div></li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="skills">
+        <h2>技能</h2>
+        <p class="lead">Skills</p>
+        <div class="cards">
+          <article class="card">
+            <svg class="star mini"><use href="#star"/></svg>
+            <h3>程式</h3>
+            <p>Python<br>C++</p>
+          </article>
+          <article class="card">
+            <svg class="star mini"><use href="#star"/></svg>
+            <h3>英文</h3>
+            <p>TOEIC 960<br>全民英檢中高級</p>
+          </article>
+          <article class="card">
+            <svg class="star mini"><use href="#star"/></svg>
+            <h3>語言</h3>
+            <p>中文（母語）<br>法文：學習中</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="chapter close">
+        <h2>想聊聊嗎？<br>寄信給我就好。</h2>
+        <div class="actions">
+          <a class="btn btn-dark" href="mailto:jeanchen404@gmail.com">寄信</a>
+        </div>
+        <svg class="cloud bank b1"><use href="#cloud"/></svg>
+        <svg class="cloud bank b2"><use href="#cloud"/></svg>
+        <svg class="cloud bank b3"><use href="#cloud"/></svg>
+      </section>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="cols">
+        <div>
+          <h4>連結</h4>
+          <a href="mailto:jeanchen404@gmail.com">Email</a>
+          <a href="https://github.com/ingjeanchen" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.facebook.com/jeanc1013/" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.instagram.com/ing_jean_chen/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+        <div>
+          <h4>頁面</h4>
+          <a href="#education">學歷</a>
+          <a href="#experience">經歷</a>
+          <a href="#skills">技能</a>
+        </div>
+      </div>
+      <div class="word" aria-hidden="true">Jean</div>
+    </div>
+  </footer>
 </body>
 </html>
