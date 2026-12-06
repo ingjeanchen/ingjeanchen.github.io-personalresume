@@ -9,7 +9,7 @@
   --wash-b: rgba(241,244,248,.7);
   --star: #f6d57a;
   --serif: var(--sans);
-  --sans: "Inter", system-ui, -apple-system, "Noto Sans TC", sans-serif;
+  --sans: "DM Sans", system-ui, -apple-system, "Noto Sans TC", sans-serif;
 }
 
 * { box-sizing: border-box; }
