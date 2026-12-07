@@ -188,3 +188,12 @@ h2 { font-size: clamp(2.5rem, 4.4vw, 4rem); line-height: 1; margin-bottom: 56px;
 .role-row .date { color: #7aa0c8; font-weight: 600; font-size: 15px; white-space: nowrap; }
 .job ul:first-child { margin-top: 0; }
 .job li strong { font-weight: 700; }
+
+/* ---------- Portrait frame ---------- */
+.portrait { display: flex; justify-content: center; padding: 64px 24px 0; }
+.frame { position: relative; margin: 0; width: 220px; padding: 12px; background: #fff;
+  border: 1px solid var(--edge); border-radius: 14px; transform: rotate(-3deg);
+  box-shadow: 0 30px 50px -28px rgba(15,30,60,.28), 0 0 0 4px rgba(255,255,255,.6); }
+.frame img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 6px; }
+.frame .mini-star { top: -10px; right: -10px; width: 22px; height: 22px; }
+.portrait + .chapter { padding-top: 96px; }
