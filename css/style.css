@@ -130,7 +130,7 @@ h2 { font-size: clamp(2.5rem, 4.4vw, 4rem); line-height: 1; margin-bottom: 56px;
 .card p { margin: 12px 0 0; color: var(--muted); font-size: 20px; line-height: 1.5; }
 
 /* ---------- 結尾雲海 ---------- */
-.close { position: relative; max-width: none; padding: 160px 24px 0; height: 640px; overflow: hidden; }
+.close { position: relative; max-width: none; padding: 0; height: 260px; overflow: hidden; }
 .close h2 { font-size: clamp(2.5rem, 5vw, 4.5rem); margin-bottom: 40px; position: relative; z-index: 1; }
 .close .actions { position: relative; z-index: 1; }
 .bank { width: 560px; height: 224px; bottom: -40px; }
@@ -139,8 +139,10 @@ h2 { font-size: clamp(2.5rem, 4.4vw, 4rem); line-height: 1; margin-bottom: 56px;
 .close .b3 { left: calc(50% + 10px); width: 520px; height: 208px; animation-duration: 18s; }
 
 /* ---------- 深色頁尾 ---------- */
-.footer { background: linear-gradient(#1e1e1e, #151515); margin-top: -48px; padding: 128px 24px 0; overflow: hidden; }
+.footer { background: linear-gradient(#1e1e1e, #151515); margin-top: -48px; padding: 112px 24px 48px; overflow: hidden; }
 .footer-inner { max-width: 1232px; margin: 0 auto; container-type: inline-size; }
+.footer-inner { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 40px; }
+.copy { margin: 0; color: rgba(255,255,255,.55); font-size: 16px; }
 .cols { display: flex; justify-content: flex-end; gap: clamp(40px, 10vw, 140px); }
 .footer h4 { margin: 0 0 12px; font-weight: 600; font-size: 18px; color: #fff; }
 .footer a { display: block; padding: 4px 0; color: rgba(255,255,255,.55); text-decoration: none; font-size: 18px; transition: color .15s; }
@@ -163,7 +165,7 @@ h2 { font-size: clamp(2.5rem, 4.4vw, 4rem); line-height: 1; margin-bottom: 56px;
   .panel-photo { width: 220px; left: 4%; top: 0; padding: 22px 20px; }
   .panel-info { width: 220px; right: 4%; top: 220px; padding: 22px 20px; }
   .panel-info strong { font-size: 18px; }
-  .close { height: 520px; padding-top: 120px; }
+  .close { height: 200px; }
   .sheet { border-radius: 0 0 32px 32px; }
   .footer { margin-top: -32px; }
 }
