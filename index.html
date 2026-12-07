@@ -45,9 +45,10 @@
     <header class="nav">
       <a class="brand" href="#top">Ying-Jiun Chen</a>
       <nav>
-        <a href="#education">Education</a>
         <a href="#experience">Experience</a>
-        <a href="#project">Project</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#awards">Awards</a>
         <a href="#service">Leadership</a>
       </nav>
       <a class="btn btn-dark" href="mailto:jeanchen404@gmail.com">Email</a>
@@ -55,7 +56,7 @@
 
     <main id="top">
       <section class="hero">
-        <p class="tag">Taiwan · AI Engineer at Micron Technology</p>
+        <p class="tag">Taoyuan, Taiwan · AI Engineer at Micron Technology</p>
         <h1>Ying-Jiun<br>Chen</h1>
         <p class="support">I build AI tools for smart manufacturing.<br>Experience, projects and links below.</p>
         <div class="actions">
@@ -69,7 +70,7 @@
             <small>NOW</small>
             <strong>Micron Technology</strong>
             <span>AI Engineer · Smart Manufacturing and AI</span>
-            <span class="star-line">✦ Since Aug. 2024</span>
+            <span class="star-line">✦ At Micron since Aug. 2024</span>
           </div>
           <div class="panel panel-info">
             <small>EDUCATION</small>
@@ -82,62 +83,73 @@
         </div>
       </section>
 
-      <section class="chapter" id="education">
-        <h2>Education</h2>
-        <div class="jobs">
-        <article class="job">
-          <div class="job-head"><h3>National Yang Ming Chiao Tung University</h3><span class="date">Sep. 2020 – Jun. 2024</span></div>
-          <p class="role">B.S. in Information Management and Finance · Hsinchu, Taiwan</p>
-          <ul>
-            <li>GPA: 3.94/4.3.</li>
-            <li>Relevant coursework: Data Structures, Algorithms, Operating Systems, Machine Learning, Artificial Intelligence, Linear Algebra, Brain and Cognitive Science.</li>
-          </ul>
-        </article>
-        </div>
-      </section>
-
-      <section class="chapter" id="experience">
+            <section class="chapter" id="experience">
         <h2>Experience</h2>
         <div class="jobs">
         <article class="job">
-          <div class="job-head"><h3>Micron Technology</h3><span class="date">Aug. 2024 – Present</span></div>
-          <p class="role">AI Engineer, Smart Manufacturing and Artificial Intelligence (fab planning and scheduling systems) · Taoyuan, Taiwan</p>
+          <div class="job-head"><h3>Micron Technology</h3><span class="date">Taoyuan, Taiwan</span></div>
+          <div class="role-row"><p class="role">AI Engineer, Smart Manufacturing and Artificial Intelligence (fab planning and scheduling systems)</p><span class="date">Aug. 2026 – Present</span></div>
+          <div class="role-row"><p class="role">Software Engineer, Smart Manufacturing and Artificial Intelligence</p><span class="date">Aug. 2024 – Jul. 2026</span></div>
           <ul>
-            <li>Designed an LLM-as-judge rubric that requires line-cited evidence for every score and co-built the GitHub Actions workflow that runs it on AI-generated documentation in 54 repositories, with 15 active users and 109 PRs reviewed.</li>
-            <li>Raised discoverable Copilot skills from 9 to 138 by packaging a co-written skill library as a single-install plugin; added a CI gate that checks every PR and brought metadata coverage to 93%.</li>
-            <li>Enabled 69 investigations into why production lots drop out of the scheduling pipeline, including independent runs by the product owner, by building a troubleshooting agent that pairs deterministic log checks with an LLM.</li>
-            <li>Shortened a fab-wide scheduling job from 45 to 6 minutes (87%) to meet its 10-minute SLA by loading details only for candidate lots, which also lowered memory use by 71%.</li>
-            <li>Reduced the Solace message volume sent to a downstream data team by 67% (3,000 to 1,000 msg/s) without losing any failure code by analyzing message types and 60 days of peak traffic across 7 fabs in Splunk.</li>
-            <li>Led the state-model design for a lot-qualification service that screens about 45,000 qualification instances every 20 minutes, bringing engineers across sites to agreement on how automatic, manual, and retry runs hand off.</li>
-            <li>Gave internal training sessions on using GitHub Copilot, including a department-wide talk for 42 colleagues.</li>
+            <li>Designed and built Doc Reviewer, an AI agent that runs in a GitHub agentic workflow with a six-criterion LLM-as-judge rubric requiring line-cited evidence, generating documentation across 57 repositories with 130 document updates.</li>
+            <li>Increased discoverable Copilot skills from 9 to 138 by packaging the skill library as a single-install plugin and implemented a CI gate to achieve 93% metadata coverage.</li>
+            <li>Built a GitHub Actions troubleshooting agent (gh-aw, Python, Splunk REST API) that pairs deterministic log checks with LLM to diagnose why production lots or qualification instances were filtered, lowering manual investigation time by 79%.</li>
+            <li>Reduced the fab-wide lot selection job for tool qualification, screening over 660k instances, from 45 to 6 minutes (87%) to meet the 10-minute SLA by loading details only for candidate lots, while also reducing memory usage by 71%.</li>
+            <li>Analyzed Solace messaging traffic for a message routing and filtering service, identifying topic subscriptions to reduce message volume by 67% (3000 to 1000 messages/sec) while preserving critical messages.</li>
+            <li>Conducted 3 internal training sessions on GitHub Copilot for 42 colleagues in the department.</li>
           </ul>
         </article>
-        <article class="job">
+          <article class="job">
           <div class="job-head"><h3>IBM</h3><span class="date">Jul. 2023 – Aug. 2023</span></div>
           <p class="role">Associate Application Consultant Intern · Taipei, Taiwan</p>
           <ul>
-            <li>Developed, with 2 other interns, an ESG report analysis pipeline on LangChain with GPT models and the OpenAI API that reduced manual review time by 85%, and tuned its prompts to raise extraction accuracy by 56% while lowering compute cost by 50%.</li>
+            <li>Built an ESG report analysis pipeline on LangChain and the OpenAI API with 2 interns, reducing manual review time by 85% and tuning prompts to raise extraction accuracy by 56% while lowering compute cost by 50%.</li>
             <li>Built a bilingual (i18n) Angular frontend prototype for a dealer credit-rating tool, supporting business users in 3+ countries during an IBM on-site engagement.</li>
           </ul>
         </article>
-        <article class="job">
+          <article class="job">
           <div class="job-head"><h3>D8AI</h3><span class="date">Jul. 2022 – Aug. 2022</span></div>
           <p class="role">Frontend Web Development Intern · Taipei, Taiwan</p>
           <ul>
-            <li>Delivered a responsive mobile web interface React product return form and tracker for a leading supermarket chain in Taiwan for their on-demand delivery service, 2 weeks ahead of schedule.</li>
+            <li>Delivered a responsive mobile web interface in React for a product return form and tracker for a leading supermarket chain in Taiwan, 2 weeks ahead of schedule.</li>
           </ul>
         </article>
         </div>
       </section>
 
-      <section class="chapter" id="project">
-        <h2>Academic Project</h2>
+      <section class="chapter" id="education">
+        <h2>Education</h2>
         <div class="jobs">
-        <article class="job">
+          <article class="job">
+          <div class="job-head"><h3>National Yang Ming Chiao Tung University</h3><span class="date">Sep. 2020 – Jun. 2024</span></div>
+          <p class="role">B.S. in Information Management and Finance · Hsinchu, Taiwan</p>
+          <ul>
+            <li>GPA: 3.94/4.3. Relevant coursework: Data Structures, Algorithms, Operating Systems, Machine Learning, Artificial Intelligence, Linear Algebra, Brain and Cognitive Science.</li>
+          </ul>
+        </article>
+        </div>
+      </section>
+
+      <section class="chapter" id="projects">
+        <h2>Projects</h2>
+        <div class="jobs">
+          <article class="job">
           <div class="job-head"><h3>Federated Learning and Homomorphic Encryption</h3><span class="date">Nov. 2023 – Dec. 2023</span></div>
           <p class="role">Academic project</p>
           <ul>
-            <li>With a team of 4, built a Python federated intrusion-detection system on NSL-KDD whose server averages CKKS-encrypted updates from 10 simulated clients without holding the decryption key (0.77 test accuracy).</li>
+            <li>With a team of 4, built a federated learning intrusion-detection system on NSL-KDD in Python whose server averages CKKS-encrypted updates from 10 simulated clients without holding the decryption key (0.77 test accuracy).</li>
+          </ul>
+        </article>
+        </div>
+      </section>
+
+      <section class="chapter" id="awards">
+        <h2>Awards and Recognition</h2>
+        <div class="jobs">
+        <article class="job">
+          <ul>
+            <li><strong>Top 2</strong>, Micron Monthly AI Innovation Showcase (Jan. 2026) — validation for qualification system's logic with GitHub Spec Kit</li>
+            <li><strong>Top 3 finalist</strong>, Micron Generative AI Adoption Contest (2025)</li>
           </ul>
         </article>
         </div>
@@ -146,25 +158,25 @@
       <section class="chapter" id="service">
         <h2>Leadership and Service</h2>
         <div class="jobs">
-        <article class="job">
+          <article class="job">
           <div class="job-head"><h3>Google Developer Student Clubs, NYCU</h3><span class="date">Oct. 2022 – May 2023</span></div>
           <p class="role">Team Lead · Hsinchu, Taiwan</p>
           <ul>
-            <li>Led a team of 8 mostly first-time programmers through a 2-week cycle to plan a mental-health alert app and designed its Figma prototype.</li>
+            <li>Led a team of 8, primarily first-time programmers, to design a mental-health alert app and delivered its Figma prototype.</li>
           </ul>
         </article>
-        <article class="job">
+          <article class="job">
           <div class="job-head"><h3>Micron Employee Volunteer Program</h3><span class="date">Oct. 2026</span></div>
           <p class="role">Volunteer Lecturer, STEM School Outreach · Taoyuan, Taiwan</p>
           <ul>
-            <li>Taught a memory technology lesson to a 7th-grade class of 30+ students, 1 of 6 classes in the program.</li>
+            <li>Taught a memory technology lesson to a 7th-grade class of 30+ students.</li>
           </ul>
         </article>
-        <article class="job">
+          <article class="job">
           <div class="job-head"><h3>NYCU Service Learning</h3><span class="date">Sep. 2020 – Jun. 2021</span></div>
           <p class="role">Volunteer Tutor · Hsinchu, Taiwan</p>
           <ul>
-            <li>Tutored disadvantaged and struggling elementary school students one-on-one on their homework at a local church (fall 2020) and a Hsinchu elementary school (spring 2021).</li>
+            <li>Provided one-on-one homework tutoring to elementary school students at a local church (fall 2020) and a Hsinchu elementary school (spring 2021).</li>
           </ul>
         </article>
         </div>
@@ -193,9 +205,10 @@
         </div>
         <div>
           <h4>Page</h4>
-          <a href="#education">Education</a>
           <a href="#experience">Experience</a>
-          <a href="#project">Project</a>
+          <a href="#education">Education</a>
+          <a href="#projects">Projects</a>
+          <a href="#awards">Awards</a>
           <a href="#service">Leadership</a>
         </div>
       </div>

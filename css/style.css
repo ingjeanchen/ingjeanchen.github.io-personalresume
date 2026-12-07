@@ -180,3 +180,9 @@ h2 { font-size: clamp(2.5rem, 4.4vw, 4rem); line-height: 1; margin-bottom: 56px;
 .job li { margin: 10px 0; padding-left: 4px; }
 .job li::marker { color: #7aa0c8; }
 @media (max-width: 520px) { .job { padding: 22px 20px; } .job h3 { font-size: 22px; } }
+
+.role-row { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 16px; flex-wrap: wrap; }
+.role-row .role { margin: 4px 0 0; }
+.role-row .date { color: #7aa0c8; font-weight: 600; font-size: 15px; white-space: nowrap; }
+.job ul:first-child { margin-top: 0; }
+.job li strong { font-weight: 700; }
