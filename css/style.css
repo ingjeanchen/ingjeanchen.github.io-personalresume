@@ -75,7 +75,7 @@ a { color: inherit; }
 .nav .btn { height: 40px; padding: 0 22px; }
 
 /* ---------- 首屏 ---------- */
-.hero { max-width: 1280px; margin: 0 auto; padding: 64px 24px 0; text-align: center; }
+.hero { max-width: 1280px; margin: 0 auto; padding: 96px 24px 0; text-align: center; }
 .tag {
   display: inline-block; margin: 0 0 20px; padding: 8px 18px;
   font: 600 14px/1.5 var(--sans); color: var(--ink);
