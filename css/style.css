@@ -197,3 +197,6 @@ h2 { font-size: clamp(2.5rem, 4.4vw, 4rem); line-height: 1; margin-bottom: 56px;
 .frame img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 6px; }
 .frame .mini-star { top: -10px; right: -10px; width: 22px; height: 22px; }
 .portrait + .chapter { padding-top: 96px; }
+
+.job ul.interests { display: grid; grid-template-columns: repeat(2, 1fr); gap: 4px 32px; }
+@media (max-width: 520px) { .job ul.interests { grid-template-columns: 1fr; } }
